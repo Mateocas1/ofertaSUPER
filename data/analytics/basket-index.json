@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T20:01:08.108Z",
+  "generatedAt": "2026-12-01T00:20:11.062Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-11-29",
-    "days": 51,
+    "seriesEnd": "2026-12-01",
+    "days": 52,
     "stores": 5,
-    "products": 40717,
+    "products": 40733,
     "basketProducts": 12,
-    "coverageDate": "2026-11-29",
+    "coverageDate": "2026-12-01",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9273
+    "avgWeightCovered": 0.9262
   },
   "basketWeights": [
     {
@@ -405,6 +405,12 @@
       "index": 100.8608,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-01",
+      "index": 100.8932,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -427,6 +433,16 @@
       "cpiChangePct": null,
       "daysCovered": 26,
       "avgWeightCovered": 0.8573
+    },
+    {
+      "month": "2026-12-01",
+      "index": 100.8932,
+      "changePct": 0.7167,
+      "cpiIndex": null,
+      "cpiRebasedIndex": null,
+      "cpiChangePct": null,
+      "daysCovered": 1,
+      "avgWeightCovered": 0.87
     }
   ],
   "cpi": {
@@ -565,7 +581,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-11-29",
+      "last_date": "2026-12-01",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -577,7 +593,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-11-29",
+      "last_date": "2026-12-01",
       "first_price": 935.3,
       "last_price": 2434.6,
       "change_pct": 160.3015
@@ -595,9 +611,9 @@
       "change_pct": 154.6382
     },
     {
-      "gtin14": "07790154009129",
+      "gtin14": "07790154009136",
       "store": "carrefour",
-      "product_name": "Cocktail Shooter Gin & Tonic 473ml",
+      "product_name": "Bebida Alcohólica Shooter Vodka & Lima 473ml",
       "brand": "SHOOTER",
       "category": "Bebidas",
       "first_date": "2026-10-10",
