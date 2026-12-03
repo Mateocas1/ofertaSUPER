@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T09:18:52.166Z",
+  "generatedAt": "2026-12-03T13:42:32.303Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-02",
-    "days": 53,
+    "seriesEnd": "2026-12-03",
+    "days": 54,
     "stores": 5,
-    "products": 40783,
+    "products": 40836,
     "basketProducts": 12,
-    "coverageDate": "2026-12-02",
+    "coverageDate": "2026-12-03",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9251
+    "avgWeightCovered": 0.9241
   },
   "basketWeights": [
     {
@@ -417,6 +417,12 @@
       "index": 101.541,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-03",
+      "index": 101.541,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -442,12 +448,12 @@
     },
     {
       "month": "2026-12-01",
-      "index": 101.2171,
-      "changePct": 1.0401,
+      "index": 101.3251,
+      "changePct": 1.1479,
       "cpiIndex": null,
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
-      "daysCovered": 2,
+      "daysCovered": 3,
       "avgWeightCovered": 0.87
     }
   ],
@@ -569,6 +575,18 @@
   },
   "topRisers": [
     {
+      "gtin14": "07798195010197",
+      "store": "disco",
+      "product_name": "Ciruela President Sin Carozo 150 Gr",
+      "brand": "VERDULERIA PROPIA",
+      "category": "Frutas y Verduras",
+      "first_date": "2026-10-03",
+      "last_date": "2026-12-03",
+      "first_price": 4299.0,
+      "last_price": 12856.25,
+      "change_pct": 199.0521
+    },
+    {
       "gtin14": "00763571816363",
       "store": "disco",
       "product_name": "Kiwi Verde Organico Cubeta 500 Gr",
@@ -587,7 +605,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -599,7 +617,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "first_price": 935.3,
       "last_price": 2434.6,
       "change_pct": 160.3015
@@ -608,18 +626,6 @@
       "gtin14": "07790154009129",
       "store": "carrefour",
       "product_name": "Cocktail Shooter Gin & Tonic 473ml",
-      "brand": "SHOOTER",
-      "category": "Bebidas",
-      "first_date": "2026-10-10",
-      "last_date": "2026-11-24",
-      "first_price": 999.0,
-      "last_price": 2499.0,
-      "change_pct": 150.1502
-    },
-    {
-      "gtin14": "07790154009136",
-      "store": "carrefour",
-      "product_name": "Bebida Alcohólica Shooter Vodka & Lima 473ml",
       "brand": "SHOOTER",
       "category": "Bebidas",
       "first_date": "2026-10-10",
