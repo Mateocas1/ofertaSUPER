@@ -57,7 +57,7 @@ precios a Parquet y la modela con DuckDB + dbt (`analytics/`):
 <!-- price-chart:start -->
 ![Evolución de precios de la canasta](analytics/assets/price-evolution.png)
 
-Fuente: snapshot real `data/catalog-snapshot.json` · Rango 2026-09-20 → 2026-12-01 · 36 días relevados.
+Fuente: snapshot real `data/catalog-snapshot.json` · Rango 2026-09-20 → 2026-12-08 · 39 días relevados.
 <!-- price-chart:end -->
 
 - `scripts/export-price-series.ts` escribe una fila por (fecha, GTIN-14, súper)
