@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T02:16:58.336Z",
+  "generatedAt": "2026-12-10T01:54:02.929Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-09",
-    "days": 59,
+    "seriesEnd": "2026-12-10",
+    "days": 60,
     "stores": 5,
-    "products": 41146,
+    "products": 41183,
     "basketProducts": 12,
-    "coverageDate": "2026-12-09",
+    "coverageDate": "2026-12-10",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9195
+    "avgWeightCovered": 0.9187
   },
   "basketWeights": [
     {
@@ -453,6 +453,12 @@
       "index": 101.7276,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-10",
+      "index": 102.0204,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -478,12 +484,12 @@
     },
     {
       "month": "2026-12-01",
-      "index": 101.4318,
-      "changePct": 1.2544,
+      "index": 101.4972,
+      "changePct": 1.3197,
       "cpiIndex": null,
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
-      "daysCovered": 8,
+      "daysCovered": 9,
       "avgWeightCovered": 0.87
     }
   ],
@@ -623,10 +629,22 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-09",
+      "last_date": "2026-12-10",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
+    },
+    {
+      "gtin14": "07798096880035",
+      "store": "vea",
+      "product_name": "Radicheta x 100 Grs",
+      "brand": "SUEÑO VERDE",
+      "category": "Frutas y Verduras",
+      "first_date": "2026-10-16",
+      "last_date": "2026-12-10",
+      "first_price": 1434.85,
+      "last_price": 4241.63,
+      "change_pct": 195.6149
     },
     {
       "gtin14": "07798134193752",
@@ -647,22 +665,10 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-09",
+      "last_date": "2026-12-10",
       "first_price": 935.3,
       "last_price": 2434.6,
       "change_pct": 160.3015
-    },
-    {
-      "gtin14": "07792052016643",
-      "store": "disco",
-      "product_name": "Espinaca Por U",
-      "brand": "VERDULERIA PROPIA",
-      "category": "Frutas y Verduras",
-      "first_date": "2026-10-05",
-      "last_date": "2026-12-09",
-      "first_price": 1299.0,
-      "last_price": 3299.0,
-      "change_pct": 153.9646
     }
   ],
   "topFallers": [
@@ -673,7 +679,7 @@
       "brand": "Proline",
       "category": "Mascotas",
       "first_date": "2026-10-27",
-      "last_date": "2026-12-06",
+      "last_date": "2026-12-10",
       "first_price": 21999.0,
       "last_price": 7999.0,
       "change_pct": -63.6393
@@ -685,7 +691,7 @@
       "brand": "Proline",
       "category": "Mascotas",
       "first_date": "2026-10-27",
-      "last_date": "2026-12-06",
+      "last_date": "2026-12-10",
       "first_price": 35199.0,
       "last_price": 12999.0,
       "change_pct": -63.07
@@ -703,18 +709,6 @@
       "change_pct": -62.7283
     },
     {
-      "gtin14": "00688264912781",
-      "store": "coto",
-      "product_name": "Salmon Rosado Porcion Latitud 45 Env 113 Grm",
-      "brand": "LATITUD 45",
-      "category": "Carnes",
-      "first_date": "2026-10-05",
-      "last_date": "2026-12-09",
-      "first_price": 12999.0,
-      "last_price": 4999.0,
-      "change_pct": -61.5432
-    },
-    {
       "gtin14": "07792319972521",
       "store": "carrefour",
       "product_name": "Espumante Extra Brut Gambei 750ml",
@@ -725,6 +719,18 @@
       "first_price": 7710.0,
       "last_price": 3000.0,
       "change_pct": -61.0895
+    },
+    {
+      "gtin14": "07799111692558",
+      "store": "carrefour",
+      "product_name": "Cucha para Perros Exterior Proline Mediana Azul CYCPR135-NS",
+      "brand": "Proline",
+      "category": "Mascotas",
+      "first_date": "2026-10-27",
+      "last_date": "2026-12-02",
+      "first_price": 254099.0,
+      "last_price": 99999.0,
+      "change_pct": -60.6457
     }
   ]
 }
