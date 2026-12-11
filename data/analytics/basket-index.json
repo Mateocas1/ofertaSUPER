@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T01:54:02.929Z",
+  "generatedAt": "2026-12-11T04:53:53.841Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-10",
-    "days": 60,
+    "seriesEnd": "2026-12-11",
+    "days": 61,
     "stores": 5,
-    "products": 41183,
+    "products": 41222,
     "basketProducts": 12,
-    "coverageDate": "2026-12-10",
+    "coverageDate": "2026-12-11",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9187
+    "avgWeightCovered": 0.9179
   },
   "basketWeights": [
     {
@@ -459,6 +459,12 @@
       "index": 102.0204,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-11",
+      "index": 102.0204,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -484,12 +490,12 @@
     },
     {
       "month": "2026-12-01",
-      "index": 101.4972,
-      "changePct": 1.3197,
+      "index": 101.5495,
+      "changePct": 1.3719,
       "cpiIndex": null,
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
-      "daysCovered": 9,
+      "daysCovered": 10,
       "avgWeightCovered": 0.87
     }
   ],
@@ -629,7 +635,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -665,7 +671,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "first_price": 935.3,
       "last_price": 2434.6,
       "change_pct": 160.3015
