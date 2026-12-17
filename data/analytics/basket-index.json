@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T05:39:44.461Z",
+  "generatedAt": "2026-12-17T17:47:18.836Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-16",
-    "days": 66,
+    "seriesEnd": "2026-12-17",
+    "days": 67,
     "stores": 5,
-    "products": 41533,
+    "products": 41567,
     "basketProducts": 12,
-    "coverageDate": "2026-12-16",
+    "coverageDate": "2026-12-17",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9142
+    "avgWeightCovered": 0.9136
   },
   "basketWeights": [
     {
@@ -495,6 +495,12 @@
       "index": 102.2809,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-17",
+      "index": 102.4361,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -520,12 +526,12 @@
     },
     {
       "month": "2026-12-01",
-      "index": 101.7719,
-      "changePct": 1.5939,
+      "index": 101.8134,
+      "changePct": 1.6353,
       "cpiIndex": null,
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
-      "daysCovered": 15,
+      "daysCovered": 16,
       "avgWeightCovered": 0.87
     }
   ],
@@ -653,7 +659,7 @@
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-17",
       "first_price": 2277.99,
       "last_price": 6799.99,
       "change_pct": 198.5083
@@ -665,7 +671,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-17",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -683,28 +689,28 @@
       "change_pct": 195.6149
     },
     {
-      "gtin14": "07798096880028",
-      "store": "disco",
-      "product_name": "Rúcula Sueño Verde 100 grs",
-      "brand": "Sueño Verde",
-      "category": "Frutas y Verduras",
-      "first_date": "2026-10-05",
-      "last_date": "2026-12-16",
-      "first_price": 3399.0,
-      "last_price": 9569.29,
-      "change_pct": 181.5325
-    },
-    {
       "gtin14": "07791720041154",
       "store": "carrefour",
       "product_name": "Repelente Carrefour Expert en spray 65 ml",
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-17",
       "first_price": 935.3,
       "last_price": 2434.6,
       "change_pct": 160.3015
+    },
+    {
+      "gtin14": "07792052016643",
+      "store": "disco",
+      "product_name": "Espinaca Por U",
+      "brand": "VERDULERIA PROPIA",
+      "category": "Frutas y Verduras",
+      "first_date": "2026-10-05",
+      "last_date": "2026-12-17",
+      "first_price": 1299.0,
+      "last_price": 3299.0,
+      "change_pct": 153.9646
     }
   ],
   "topFallers": [
@@ -715,7 +721,7 @@
       "brand": "Proline",
       "category": "Mascotas",
       "first_date": "2026-10-27",
-      "last_date": "2026-12-14",
+      "last_date": "2026-12-17",
       "first_price": 21999.0,
       "last_price": 7999.0,
       "change_pct": -63.6393
@@ -727,7 +733,7 @@
       "brand": "Proline",
       "category": "Mascotas",
       "first_date": "2026-10-27",
-      "last_date": "2026-12-14",
+      "last_date": "2026-12-17",
       "first_price": 35199.0,
       "last_price": 12999.0,
       "change_pct": -63.07
@@ -751,7 +757,7 @@
       "brand": "NORTON",
       "category": "Bebidas",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-17",
       "first_price": 7805.0,
       "last_price": 3000.0,
       "change_pct": -61.5631
@@ -763,7 +769,7 @@
       "brand": "Maison Chapoutier",
       "category": "Bebidas",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-17",
       "first_price": 25990.0,
       "last_price": 10000.0,
       "change_pct": -61.5237
