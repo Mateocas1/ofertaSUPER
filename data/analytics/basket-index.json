@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T17:19:51.910Z",
+  "generatedAt": "2026-12-19T16:32:30.795Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-18",
-    "days": 68,
+    "seriesEnd": "2026-12-19",
+    "days": 69,
     "stores": 5,
-    "products": 41623,
+    "products": 41682,
     "basketProducts": 12,
-    "coverageDate": "2026-12-18",
+    "coverageDate": "2026-12-19",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9129
+    "avgWeightCovered": 0.9123
   },
   "basketWeights": [
     {
@@ -507,6 +507,12 @@
       "index": 101.7751,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-19",
+      "index": 101.7751,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -532,12 +538,12 @@
     },
     {
       "month": "2026-12-01",
-      "index": 101.8111,
-      "changePct": 1.633,
+      "index": 101.8091,
+      "changePct": 1.631,
       "cpiIndex": null,
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
-      "daysCovered": 17,
+      "daysCovered": 18,
       "avgWeightCovered": 0.87
     }
   ],
@@ -665,7 +671,7 @@
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-19",
       "first_price": 2277.99,
       "last_price": 6799.99,
       "change_pct": 198.5083
@@ -677,7 +683,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-19",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -695,16 +701,16 @@
       "change_pct": 195.6149
     },
     {
-      "gtin14": "07791720041154",
-      "store": "carrefour",
-      "product_name": "Repelente Carrefour Expert en spray 65 ml",
-      "brand": "Carrefour",
-      "category": "Perfumería",
-      "first_date": "2026-10-05",
-      "last_date": "2026-12-18",
-      "first_price": 935.3,
-      "last_price": 2434.6,
-      "change_pct": 160.3015
+      "gtin14": "07790139101176",
+      "store": "vea",
+      "product_name": "Vinagre De Manzana Favinco 1 Ltr",
+      "brand": "FAVINCO",
+      "category": "Almacén",
+      "first_date": "2026-10-10",
+      "last_date": "2026-12-19",
+      "first_price": 1590.0,
+      "last_price": 4390.0,
+      "change_pct": 176.1006
     },
     {
       "gtin14": "07792052016643",
@@ -713,10 +719,10 @@
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-19",
       "first_price": 1299.0,
-      "last_price": 3299.0,
-      "change_pct": 153.9646
+      "last_price": 3499.0,
+      "change_pct": 169.361
     }
   ],
   "topFallers": [
@@ -751,7 +757,7 @@
       "brand": "Al Haramain",
       "category": "Perfumería",
       "first_date": "2026-10-29",
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-19",
       "first_price": 156480.0,
       "last_price": 57930.0,
       "change_pct": -62.9793
@@ -775,7 +781,7 @@
       "brand": "NORTON",
       "category": "Bebidas",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-19",
       "first_price": 7805.0,
       "last_price": 3000.0,
       "change_pct": -61.5631
