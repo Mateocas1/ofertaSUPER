@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T16:44:18.042Z",
+  "generatedAt": "2026-12-21T20:49:05.224Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-20",
-    "days": 70,
+    "seriesEnd": "2026-12-21",
+    "days": 71,
     "stores": 5,
-    "products": 41713,
+    "products": 41734,
     "basketProducts": 12,
-    "coverageDate": "2026-12-20",
+    "coverageDate": "2026-12-21",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9117
+    "avgWeightCovered": 0.9111
   },
   "basketWeights": [
     {
@@ -519,6 +519,12 @@
       "index": 101.7751,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-21",
+      "index": 101.7751,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -544,12 +550,12 @@
     },
     {
       "month": "2026-12-01",
-      "index": 101.8073,
-      "changePct": 1.6292,
+      "index": 101.8057,
+      "changePct": 1.6276,
       "cpiIndex": null,
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
-      "daysCovered": 19,
+      "daysCovered": 20,
       "avgWeightCovered": 0.87
     }
   ],
@@ -677,7 +683,7 @@
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "first_price": 2277.99,
       "last_price": 6799.99,
       "change_pct": 198.5083
@@ -689,7 +695,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -713,7 +719,7 @@
       "brand": "FAVINCO",
       "category": "Almacén",
       "first_date": "2026-10-10",
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "first_price": 1590.0,
       "last_price": 4390.0,
       "change_pct": 176.1006
@@ -725,7 +731,7 @@
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "first_price": 1299.0,
       "last_price": 3499.0,
       "change_pct": 169.361
@@ -775,7 +781,7 @@
       "brand": "NORTON",
       "category": "Bebidas",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "first_price": 7805.0,
       "last_price": 3000.0,
       "change_pct": -61.5631
@@ -787,7 +793,7 @@
       "brand": "Maison Chapoutier",
       "category": "Bebidas",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "first_price": 25990.0,
       "last_price": 10000.0,
       "change_pct": -61.5237
