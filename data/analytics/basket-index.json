@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T20:49:05.224Z",
+  "generatedAt": "2026-12-22T18:40:37.021Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-21",
-    "days": 71,
+    "seriesEnd": "2026-12-22",
+    "days": 72,
     "stores": 5,
-    "products": 41734,
+    "products": 41781,
     "basketProducts": 12,
-    "coverageDate": "2026-12-21",
+    "coverageDate": "2026-12-22",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9111
+    "avgWeightCovered": 0.9106
   },
   "basketWeights": [
     {
@@ -525,6 +525,12 @@
       "index": 101.7751,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-22",
+      "index": 101.7751,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -550,12 +556,12 @@
     },
     {
       "month": "2026-12-01",
-      "index": 101.8057,
-      "changePct": 1.6276,
+      "index": 101.8043,
+      "changePct": 1.6263,
       "cpiIndex": null,
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
-      "daysCovered": 20,
+      "daysCovered": 21,
       "avgWeightCovered": 0.87
     }
   ],
@@ -683,7 +689,7 @@
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "first_price": 2277.99,
       "last_price": 6799.99,
       "change_pct": 198.5083
@@ -695,7 +701,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -719,7 +725,7 @@
       "brand": "FAVINCO",
       "category": "Almacén",
       "first_date": "2026-10-10",
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "first_price": 1590.0,
       "last_price": 4390.0,
       "change_pct": 176.1006
@@ -731,7 +737,7 @@
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "first_price": 1299.0,
       "last_price": 3499.0,
       "change_pct": 169.361
@@ -745,7 +751,7 @@
       "brand": "Proline",
       "category": "Mascotas",
       "first_date": "2026-10-27",
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-22",
       "first_price": 21999.0,
       "last_price": 7999.0,
       "change_pct": -63.6393
@@ -757,10 +763,22 @@
       "brand": "Proline",
       "category": "Mascotas",
       "first_date": "2026-10-27",
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-22",
       "first_price": 35199.0,
       "last_price": 12999.0,
       "change_pct": -63.07
+    },
+    {
+      "gtin14": "06291108730515",
+      "store": "carrefour",
+      "product_name": "Perfume Al Haramain Amber Oud Gold Edition EDP 120ml",
+      "brand": "Al Haramain",
+      "category": "Perfumería",
+      "first_date": "2026-10-29",
+      "last_date": "2026-12-22",
+      "first_price": 156480.0,
+      "last_price": 57930.0,
+      "change_pct": -62.9793
     },
     {
       "gtin14": "07791843004166",
@@ -781,22 +799,10 @@
       "brand": "NORTON",
       "category": "Bebidas",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "first_price": 7805.0,
       "last_price": 3000.0,
       "change_pct": -61.5631
-    },
-    {
-      "gtin14": "03391184110058",
-      "store": "carrefour",
-      "product_name": "Vino tinto Rhone Rouge Maison Chapoutier 2024 750 ml",
-      "brand": "Maison Chapoutier",
-      "category": "Bebidas",
-      "first_date": "2026-10-09",
-      "last_date": "2026-12-21",
-      "first_price": 25990.0,
-      "last_price": 10000.0,
-      "change_pct": -61.5237
     }
   ]
 }
