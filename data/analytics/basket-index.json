@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T18:37:29.070Z",
+  "generatedAt": "2026-12-25T18:10:42.220Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-24",
-    "days": 74,
+    "seriesEnd": "2026-12-25",
+    "days": 75,
     "stores": 5,
-    "products": 41914,
+    "products": 41967,
     "basketProducts": 12,
-    "coverageDate": "2026-12-24",
+    "coverageDate": "2026-12-25",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9095
+    "avgWeightCovered": 0.9089
   },
   "basketWeights": [
     {
@@ -543,6 +543,12 @@
       "index": 101.4303,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-25",
+      "index": 101.6372,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -568,12 +574,12 @@
     },
     {
       "month": "2026-12-01",
-      "index": 101.7717,
-      "changePct": 1.5937,
+      "index": 101.7661,
+      "changePct": 1.5881,
       "cpiIndex": null,
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
-      "daysCovered": 23,
+      "daysCovered": 24,
       "avgWeightCovered": 0.87
     }
   ],
@@ -701,7 +707,7 @@
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-24",
+      "last_date": "2026-12-25",
       "first_price": 2277.99,
       "last_price": 6799.99,
       "change_pct": 198.5083
@@ -713,7 +719,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-24",
+      "last_date": "2026-12-25",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -737,7 +743,7 @@
       "brand": "SERENITO",
       "category": "Lácteos",
       "first_date": "2026-10-06",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-25",
       "first_price": 52.47,
       "last_price": 150.0,
       "change_pct": 185.8776
@@ -749,7 +755,7 @@
       "brand": "FAVINCO",
       "category": "Almacén",
       "first_date": "2026-10-10",
-      "last_date": "2026-12-24",
+      "last_date": "2026-12-25",
       "first_price": 1590.0,
       "last_price": 4390.0,
       "change_pct": 176.1006
@@ -763,46 +769,10 @@
       "brand": "NESTLE",
       "category": "Almacén",
       "first_date": "2026-10-23",
-      "last_date": "2026-12-24",
+      "last_date": "2026-12-25",
       "first_price": 2209.0,
       "last_price": 792.0,
       "change_pct": -64.1467
-    },
-    {
-      "gtin14": "07799111694330",
-      "store": "carrefour",
-      "product_name": "Peluche Pato con Chifle para Perros Proline JPMPR567-NS",
-      "brand": "Proline",
-      "category": "Mascotas",
-      "first_date": "2026-10-27",
-      "last_date": "2026-12-22",
-      "first_price": 21999.0,
-      "last_price": 7999.0,
-      "change_pct": -63.6393
-    },
-    {
-      "gtin14": "07799111691919",
-      "store": "carrefour",
-      "product_name": "Manta de Estimulacion para Gatos Proline Pizza JPMPR551-NS",
-      "brand": "Proline",
-      "category": "Mascotas",
-      "first_date": "2026-10-27",
-      "last_date": "2026-12-22",
-      "first_price": 35199.0,
-      "last_price": 12999.0,
-      "change_pct": -63.07
-    },
-    {
-      "gtin14": "06291108730515",
-      "store": "carrefour",
-      "product_name": "Perfume Al Haramain Amber Oud Gold Edition EDP 120ml",
-      "brand": "Al Haramain",
-      "category": "Perfumería",
-      "first_date": "2026-10-29",
-      "last_date": "2026-12-24",
-      "first_price": 156480.0,
-      "last_price": 57930.0,
-      "change_pct": -62.9793
     },
     {
       "gtin14": "07791843004166",
@@ -815,6 +785,42 @@
       "first_price": 8049.0,
       "last_price": 3000.0,
       "change_pct": -62.7283
+    },
+    {
+      "gtin14": "07792319971869",
+      "store": "carrefour",
+      "product_name": "Vino Merlot Select Norton 750ml",
+      "brand": "NORTON",
+      "category": "Bebidas",
+      "first_date": "2026-10-09",
+      "last_date": "2026-12-25",
+      "first_price": 7805.0,
+      "last_price": 3000.0,
+      "change_pct": -61.5631
+    },
+    {
+      "gtin14": "03391184110058",
+      "store": "carrefour",
+      "product_name": "Vino tinto Rhone Rouge Maison Chapoutier 2024 750 ml",
+      "brand": "Maison Chapoutier",
+      "category": "Bebidas",
+      "first_date": "2026-10-09",
+      "last_date": "2026-12-25",
+      "first_price": 25990.0,
+      "last_price": 10000.0,
+      "change_pct": -61.5237
+    },
+    {
+      "gtin14": "07792319972521",
+      "store": "carrefour",
+      "product_name": "Espumante Extra Brut Gambei 750ml",
+      "brand": "GAMBEI",
+      "category": "Bebidas",
+      "first_date": "2026-10-13",
+      "last_date": "2026-12-18",
+      "first_price": 7710.0,
+      "last_price": 3000.0,
+      "change_pct": -61.0895
     }
   ]
 }
