@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T18:10:42.220Z",
+  "generatedAt": "2026-12-26T17:29:20.195Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-25",
-    "days": 75,
+    "seriesEnd": "2026-12-26",
+    "days": 76,
     "stores": 5,
-    "products": 41967,
+    "products": 42162,
     "basketProducts": 12,
-    "coverageDate": "2026-12-25",
+    "coverageDate": "2026-12-26",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9089
+    "avgWeightCovered": 0.9084
   },
   "basketWeights": [
     {
@@ -549,6 +549,12 @@
       "index": 101.6372,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-26",
+      "index": 101.4303,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -574,12 +580,12 @@
     },
     {
       "month": "2026-12-01",
-      "index": 101.7661,
-      "changePct": 1.5881,
+      "index": 101.7527,
+      "changePct": 1.5747,
       "cpiIndex": null,
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
-      "daysCovered": 24,
+      "daysCovered": 25,
       "avgWeightCovered": 0.87
     }
   ],
@@ -707,7 +713,7 @@
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-25",
+      "last_date": "2026-12-26",
       "first_price": 2277.99,
       "last_price": 6799.99,
       "change_pct": 198.5083
@@ -719,7 +725,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-25",
+      "last_date": "2026-12-26",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -743,7 +749,7 @@
       "brand": "SERENITO",
       "category": "Lácteos",
       "first_date": "2026-10-06",
-      "last_date": "2026-12-25",
+      "last_date": "2026-12-26",
       "first_price": 52.47,
       "last_price": 150.0,
       "change_pct": 185.8776
@@ -755,25 +761,13 @@
       "brand": "FAVINCO",
       "category": "Almacén",
       "first_date": "2026-10-10",
-      "last_date": "2026-12-25",
+      "last_date": "2026-12-26",
       "first_price": 1590.0,
       "last_price": 4390.0,
       "change_pct": 176.1006
     }
   ],
   "topFallers": [
-    {
-      "gtin14": "08445291565364",
-      "store": "carrefour",
-      "product_name": "NESTLÉ® Chocolate Semiamargo x25g",
-      "brand": "NESTLE",
-      "category": "Almacén",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-25",
-      "first_price": 2209.0,
-      "last_price": 792.0,
-      "change_pct": -64.1467
-    },
     {
       "gtin14": "07791843004166",
       "store": "carrefour",
@@ -793,7 +787,7 @@
       "brand": "NORTON",
       "category": "Bebidas",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-25",
+      "last_date": "2026-12-26",
       "first_price": 7805.0,
       "last_price": 3000.0,
       "change_pct": -61.5631
@@ -805,7 +799,7 @@
       "brand": "Maison Chapoutier",
       "category": "Bebidas",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-25",
+      "last_date": "2026-12-26",
       "first_price": 25990.0,
       "last_price": 10000.0,
       "change_pct": -61.5237
@@ -821,6 +815,18 @@
       "first_price": 7710.0,
       "last_price": 3000.0,
       "change_pct": -61.0895
+    },
+    {
+      "gtin14": "07799111692558",
+      "store": "carrefour",
+      "product_name": "Cucha para Perros Exterior Proline Mediana Azul CYCPR135-NS",
+      "brand": "Proline",
+      "category": "Mascotas",
+      "first_date": "2026-10-27",
+      "last_date": "2026-12-02",
+      "first_price": 254099.0,
+      "last_price": 99999.0,
+      "change_pct": -60.6457
     }
   ]
 }
