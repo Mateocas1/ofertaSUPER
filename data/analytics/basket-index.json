@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T17:29:20.195Z",
+  "generatedAt": "2026-12-27T18:15:05.690Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-26",
-    "days": 76,
+    "seriesEnd": "2026-12-27",
+    "days": 77,
     "stores": 5,
-    "products": 42162,
+    "products": 42180,
     "basketProducts": 12,
-    "coverageDate": "2026-12-26",
+    "coverageDate": "2026-12-27",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9084
+    "avgWeightCovered": 0.9079
   },
   "basketWeights": [
     {
@@ -555,6 +555,12 @@
       "index": 101.4303,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-27",
+      "index": 101.5198,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -580,12 +586,12 @@
     },
     {
       "month": "2026-12-01",
-      "index": 101.7527,
-      "changePct": 1.5747,
+      "index": 101.7437,
+      "changePct": 1.5658,
       "cpiIndex": null,
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
-      "daysCovered": 25,
+      "daysCovered": 26,
       "avgWeightCovered": 0.87
     }
   ],
@@ -707,13 +713,25 @@
   },
   "topRisers": [
     {
+      "gtin14": "07798195010197",
+      "store": "jumbo",
+      "product_name": "Ciruela President Sin Carozo 150 Gr",
+      "brand": "VERDULERIA PROPIA",
+      "category": "Frutas y Verduras",
+      "first_date": "2026-10-10",
+      "last_date": "2026-12-27",
+      "first_price": 4299.0,
+      "last_price": 12856.25,
+      "change_pct": 199.0521
+    },
+    {
       "gtin14": "00763571816363",
       "store": "disco",
       "product_name": "Kiwi Verde Organico Cubeta 500 Gr",
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-26",
+      "last_date": "2026-12-27",
       "first_price": 2277.99,
       "last_price": 6799.99,
       "change_pct": 198.5083
@@ -725,7 +743,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-26",
+      "last_date": "2026-12-27",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -753,21 +771,33 @@
       "first_price": 52.47,
       "last_price": 150.0,
       "change_pct": 185.8776
-    },
-    {
-      "gtin14": "07790139101176",
-      "store": "vea",
-      "product_name": "Vinagre De Manzana Favinco 1 Ltr",
-      "brand": "FAVINCO",
-      "category": "Almacén",
-      "first_date": "2026-10-10",
-      "last_date": "2026-12-26",
-      "first_price": 1590.0,
-      "last_price": 4390.0,
-      "change_pct": 176.1006
     }
   ],
   "topFallers": [
+    {
+      "gtin14": "07792052072540",
+      "store": "disco",
+      "product_name": "Bebida A Base De Hierbas Serrano 1.5 Lts Cuisine & Co",
+      "brand": "Cuisine & CO",
+      "category": "Bebidas",
+      "first_date": "2026-10-25",
+      "last_date": "2026-12-27",
+      "first_price": 3200.0,
+      "last_price": 1086.49,
+      "change_pct": -66.0472
+    },
+    {
+      "gtin14": "06291108730515",
+      "store": "carrefour",
+      "product_name": "Perfume Al Haramain Amber Oud Gold Edition EDP 120ml",
+      "brand": "Al Haramain",
+      "category": "Perfumería",
+      "first_date": "2026-10-29",
+      "last_date": "2026-12-27",
+      "first_price": 156480.0,
+      "last_price": 57930.0,
+      "change_pct": -62.9793
+    },
     {
       "gtin14": "07791843004166",
       "store": "carrefour",
@@ -799,34 +829,10 @@
       "brand": "Maison Chapoutier",
       "category": "Bebidas",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-26",
+      "last_date": "2026-12-27",
       "first_price": 25990.0,
       "last_price": 10000.0,
       "change_pct": -61.5237
-    },
-    {
-      "gtin14": "07792319972521",
-      "store": "carrefour",
-      "product_name": "Espumante Extra Brut Gambei 750ml",
-      "brand": "GAMBEI",
-      "category": "Bebidas",
-      "first_date": "2026-10-13",
-      "last_date": "2026-12-18",
-      "first_price": 7710.0,
-      "last_price": 3000.0,
-      "change_pct": -61.0895
-    },
-    {
-      "gtin14": "07799111692558",
-      "store": "carrefour",
-      "product_name": "Cucha para Perros Exterior Proline Mediana Azul CYCPR135-NS",
-      "brand": "Proline",
-      "category": "Mascotas",
-      "first_date": "2026-10-27",
-      "last_date": "2026-12-02",
-      "first_price": 254099.0,
-      "last_price": 99999.0,
-      "change_pct": -60.6457
     }
   ]
 }
