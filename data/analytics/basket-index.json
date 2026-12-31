@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T19:05:25.015Z",
+  "generatedAt": "2026-12-31T18:58:15.841Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-30",
-    "days": 80,
+    "seriesEnd": "2026-12-31",
+    "days": 81,
     "stores": 5,
-    "products": 42248,
+    "products": 42262,
     "basketProducts": 12,
-    "coverageDate": "2026-12-30",
+    "coverageDate": "2026-12-31",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.9065
+    "avgWeightCovered": 0.906
   },
   "basketWeights": [
     {
@@ -579,6 +579,12 @@
       "index": 101.2555,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2026-12-31",
+      "index": 102.319,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -604,12 +610,12 @@
     },
     {
       "month": "2026-12-01",
-      "index": 101.6974,
-      "changePct": 1.5195,
+      "index": 101.7182,
+      "changePct": 1.5403,
       "cpiIndex": null,
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
-      "daysCovered": 29,
+      "daysCovered": 30,
       "avgWeightCovered": 0.87
     }
   ],
@@ -737,7 +743,7 @@
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "first_price": 2277.99,
       "last_price": 6799.99,
       "change_pct": 198.5083
@@ -749,7 +755,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -785,7 +791,7 @@
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "first_price": 1299.0,
       "last_price": 3699.0,
       "change_pct": 184.7575
@@ -811,7 +817,7 @@
       "brand": "FEDERICO DE ALVEAR",
       "category": "Bebidas",
       "first_date": "2026-10-13",
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "first_price": 8425.0,
       "last_price": 3000.0,
       "change_pct": -64.3917
@@ -823,22 +829,10 @@
       "brand": "HUMOS",
       "category": "Carnes",
       "first_date": "2026-10-08",
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "first_price": 9999.69,
       "last_price": 3699.0,
       "change_pct": -63.0089
-    },
-    {
-      "gtin14": "06291108730515",
-      "store": "carrefour",
-      "product_name": "Perfume Al Haramain Amber Oud Gold Edition EDP 120ml",
-      "brand": "Al Haramain",
-      "category": "Perfumería",
-      "first_date": "2026-10-29",
-      "last_date": "2026-12-30",
-      "first_price": 156480.0,
-      "last_price": 57930.0,
-      "change_pct": -62.9793
     },
     {
       "gtin14": "07791843004166",
@@ -851,6 +845,18 @@
       "first_price": 8049.0,
       "last_price": 3000.0,
       "change_pct": -62.7283
+    },
+    {
+      "gtin14": "07792319971869",
+      "store": "carrefour",
+      "product_name": "Vino Merlot Select Norton 750ml",
+      "brand": "NORTON",
+      "category": "Bebidas",
+      "first_date": "2026-10-09",
+      "last_date": "2026-12-26",
+      "first_price": 7805.0,
+      "last_price": 3000.0,
+      "change_pct": -61.5631
     }
   ]
 }
