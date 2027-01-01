@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T18:58:15.841Z",
+  "generatedAt": "2027-01-01T19:34:55.599Z",
   "source": "release",
   "status": "ready",
   "statusReason": null,
@@ -14,16 +14,16 @@
   "baseDate": "2026-10-03",
   "coverage": {
     "seriesStart": "2026-10-03",
-    "seriesEnd": "2026-12-31",
-    "days": 81,
+    "seriesEnd": "2027-01-01",
+    "days": 82,
     "stores": 5,
-    "products": 42262,
+    "products": 42290,
     "basketProducts": 12,
-    "coverageDate": "2026-12-31",
+    "coverageDate": "2027-01-01",
     "basketProductsCovered": 10,
     "totalWeight": 1.0,
     "weightCovered": 0.87,
-    "avgWeightCovered": 0.906
+    "avgWeightCovered": 0.9056
   },
   "basketWeights": [
     {
@@ -585,6 +585,12 @@
       "index": 102.319,
       "productsCovered": 10,
       "weightCovered": 0.87
+    },
+    {
+      "date": "2027-01-01",
+      "index": 102.319,
+      "productsCovered": 10,
+      "weightCovered": 0.87
     }
   ],
   "basketMonthly": [
@@ -616,6 +622,16 @@
       "cpiRebasedIndex": null,
       "cpiChangePct": null,
       "daysCovered": 30,
+      "avgWeightCovered": 0.87
+    },
+    {
+      "month": "2027-01-01",
+      "index": 102.319,
+      "changePct": 0.5907,
+      "cpiIndex": null,
+      "cpiRebasedIndex": null,
+      "cpiChangePct": null,
+      "daysCovered": 1,
       "avgWeightCovered": 0.87
     }
   ],
@@ -737,13 +753,25 @@
   },
   "topRisers": [
     {
+      "gtin14": "07798195010197",
+      "store": "vea",
+      "product_name": "Ciruela President Sin Carozo 150 Gr",
+      "brand": "VERDULERIA PROPIA",
+      "category": "Frutas y Verduras",
+      "first_date": "2026-10-10",
+      "last_date": "2027-01-01",
+      "first_price": 4299.0,
+      "last_price": 12856.25,
+      "change_pct": 199.0521
+    },
+    {
       "gtin14": "00763571816363",
       "store": "disco",
       "product_name": "Kiwi Verde Organico Cubeta 500 Gr",
       "brand": "VERDULERIA PROPIA",
       "category": "Frutas y Verduras",
       "first_date": "2026-10-09",
-      "last_date": "2026-12-31",
+      "last_date": "2027-01-01",
       "first_price": 2277.99,
       "last_price": 6799.99,
       "change_pct": 198.5083
@@ -755,7 +783,7 @@
       "brand": "Carrefour",
       "category": "Perfumería",
       "first_date": "2026-10-05",
-      "last_date": "2026-12-31",
+      "last_date": "2027-01-01",
       "first_price": 2370.25,
       "last_price": 7020.5,
       "change_pct": 196.1924
@@ -779,22 +807,10 @@
       "brand": "SERENITO",
       "category": "Lácteos",
       "first_date": "2026-10-06",
-      "last_date": "2026-12-29",
+      "last_date": "2027-01-01",
       "first_price": 52.47,
       "last_price": 150.0,
       "change_pct": 185.8776
-    },
-    {
-      "gtin14": "07792052016643",
-      "store": "disco",
-      "product_name": "Espinaca Por U",
-      "brand": "VERDULERIA PROPIA",
-      "category": "Frutas y Verduras",
-      "first_date": "2026-10-05",
-      "last_date": "2026-12-31",
-      "first_price": 1299.0,
-      "last_price": 3699.0,
-      "change_pct": 184.7575
     }
   ],
   "topFallers": [
@@ -817,7 +833,7 @@
       "brand": "FEDERICO DE ALVEAR",
       "category": "Bebidas",
       "first_date": "2026-10-13",
-      "last_date": "2026-12-31",
+      "last_date": "2027-01-01",
       "first_price": 8425.0,
       "last_price": 3000.0,
       "change_pct": -64.3917
@@ -829,7 +845,7 @@
       "brand": "HUMOS",
       "category": "Carnes",
       "first_date": "2026-10-08",
-      "last_date": "2026-12-31",
+      "last_date": "2027-01-01",
       "first_price": 9999.69,
       "last_price": 3699.0,
       "change_pct": -63.0089
